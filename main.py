@@ -8,7 +8,9 @@ from discord.ext import commands
 from replit import db
 from keep_alive import keep_alive
 canvas_token = os.getenv('Canvas_token')
-bot = commands.Bot(command_prefix='!')
+intents = discord.Intents.default()
+intents.message_content = True
+bot = commands.Bot(command_prefix='!', intents=intents)
 #cr_bot = commands.Bot(command_prefix='!cr')
 #discord = os.getenv('discord_bot_token')
 cr = os.getenv('clash_royale_token')
